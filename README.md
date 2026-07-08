@@ -1,22 +1,12 @@
-<h1>Hello, world!</h1>
+<h1>Senior Frontend Engineer</h1>
 
-<table>
-  <tr>
-    <td align="center">
-      <a href="https://linkedin.com/in/samuelpietra" target="_blank" rel="noreferrer">
-        <img alt="Samuel Pietra" src="https://github.com/samuelpietra.png?size=160" width="100" height="100" />
-        <br />
-        <strong>Samuel Pietra ↗</strong>
-      </a>
-    </td>
-    <td align="center">
-      <strong>Sr. Frontend Engineer</strong>
-      <br />
-      <sub>React.js • TypeScript</sub>
-      <br />
-      <sub>8+ years experience</sub>
-      <br />
-      <sub>Belo Horizonte, BR</sub>
-    </td>
-  </tr>
-</table>
+<p>
+  Turning complex technical decisions into reliable software, aiming for products people can use with clarity.
+</p>
+
+<ul>
+  <li>⚛️ 8+ years of experience w/ JavaScript, TypeScript, React.js</li>
+  <li>🌍 Based in Brazil, working remotely for clients worldwide</li>
+  <li>🚀 I'm building my own <a href="https://pietra-ui.vercel.app" target="_blank">Pietra UI</a> Design System</li>
+  <li>👤 You can check my personal portfolio <a href="https://samuelpietra.vercel.app" target="_blank">here</a></li>
+</ul>
